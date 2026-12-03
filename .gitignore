@@ -1,0 +1,9 @@
+/.idea
+
+# Operating system metadata
+.DS_Store
+._*
+Thumbs.db
+[Dd]esktop.ini
+
+/ko/
