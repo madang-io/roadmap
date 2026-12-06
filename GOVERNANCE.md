@@ -26,7 +26,7 @@ The organization admin appoints a maintainer when a project is accepted and reco
 
 ## How decisions are made
 
-Most decisions are made in pull requests: a change is agreed when it is approved and merged. Discussion can happen anywhere, but a decision only counts once it is on the default branch of the right repository.
+Most decisions are made in pull requests: a change is agreed when it is approved and merged. Discussion can happen anywhere, but a decision only counts once it is merged into the right repository's integration branch. That is the default branch unless the project's `CONTRIBUTING.md` names another. In DORAN it is `develop`, so an RFC decision is adopted when it is merged into `develop`, before a release brings it to `main`.
 
 | Decision | Where | Who approves |
 | --- | --- | --- |
