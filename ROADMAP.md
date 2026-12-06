@@ -8,7 +8,7 @@ Madang's current focus is cooperation between AI systems. Over time, our work ma
 
 Our first organizational goal is to give a new contributor enough context to decide where to take an idea. Someone with feedback on DORAN's messages should be able to reach the protocol review. Someone with a related idea for a different project should be able to propose it to Madang.
 
-We can mark this goal complete when the team has approved the organization's scope, the first project profile, and the proposal and review process on `main`. [DORAN project profile](projects/doran.md) · [Review process](README.md#how-we-change-the-roadmap)
+We can mark this goal complete when the team has approved the organization's scope, the first project profile, and the proposal and review process on `main`. [DORAN project profile](projects/doran.md) · [Review process](CONTRIBUTING.md#how-we-change-the-roadmap)
 
 ## Next — review the first related project idea
 
@@ -22,4 +22,4 @@ Look for problems that recur across projects. For example, if two teams struggle
 
 ## When to update this document
 
-Propose an update when Madang adopts or revises a priority, accepts a project, or reaches an organizational milestone. Include the reason and a link to the proposal, decision, or result. Each project maintains its own design, implementation milestones, and release plans. [Contribution workflow](README.md#how-we-change-the-roadmap)
+Propose an update when Madang adopts or revises a priority, accepts a project, or reaches an organizational milestone. Include the reason and a link to the proposal, decision, or result. Each project maintains its own design, implementation milestones, and release plans. [Contribution workflow](CONTRIBUTING.md#how-we-change-the-roadmap)
