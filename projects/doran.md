@@ -1,5 +1,7 @@
 # DORAN (도란)
 
+**Stage:** Incubating · **Maintainer:** `log0to1`
+
 DORAN is Madang's first project. It proposes an open protocol that lets a program running on one device ask a peer what it can do, send it a task, and understand the outcome. A cloud service and an edge device may run different models and still need to agree on what a request and its response mean.
 
 ## Why Madang started here
