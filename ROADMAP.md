@@ -16,6 +16,8 @@ When a concrete proposal arrives, ask what problem it solves, who faces it, and 
 
 Record the outcome and its reasoning in this repository. If Madang takes on the project, add a profile and link to the place where its contributors work. If the team defers the idea, record what would make it worth revisiting. The milestone is a reasoned decision on a real proposal.
 
+The first proposal is Saegim, an edge AI hardware library for DORAN nodes. It addresses a question DORAN's vision raises but cannot answer alone: what a sensor device needs in order to act as a DORAN node. Its work splits cleanly from DORAN's, since protocol rules and their implementations stay in DORAN and Saegim proposes what constrained devices need there. [Saegim project profile](projects/saegim.md)
+
 ## Later — share work that helps several projects
 
 Look for problems that recur across projects. For example, if two teams struggle to check whether their implementations work together, a shared set of test cases could be worth maintaining. Before adding that work to the roadmap, identify the projects that would use it and the result they expect. SDKs, developer tools, and shared infrastructure remain possibilities until there is a concrete need.
