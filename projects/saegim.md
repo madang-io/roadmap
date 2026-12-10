@@ -12,7 +12,7 @@ DORAN's vision includes edge nodes that run small models and ask a peer for help
 
 | Layer | Role | Where |
 | --- | --- | --- |
-| Protocol | Message rules, and implementations that every node can build on, including a Rust implementation for microcontrollers | [DORAN](https://github.com/madang-io/doran) |
+| Protocol | Message rules, and implementations that every node can build on, including a planned Rust implementation for microcontrollers | [DORAN](https://github.com/madang-io/doran) |
 | Library | Transport drivers, board support, capability adapters, inference engines and their hardware blocks | [Saegim](https://github.com/madang-io/saegim) |
 | Solution | Complete devices that combine Saegim components with application software | A private prototype repository for internal work, to be opened when its results are shared |
 
@@ -22,7 +22,7 @@ Saegim does not reimplement the protocol. Parsing and validating DORAN messages 
 
 Saegim plans for three forms of edge node: a full node on a microcontroller, a fixed-function node with a hardwired DORAN responder, and a simple sensor that reports to a gateway acting as its DORAN node. The first work runs on two tracks. [Edge node forms](https://github.com/madang-io/saegim/blob/develop/docs/edge-node-forms.md)
 
-1. **A DORAN node on a microcontroller.** A board runs DORAN's Rust implementation, talks to a computer over a serial link, and completes the three RFC-0001 exchanges with DORAN's Python reference implementation.
+1. **A DORAN node on a microcontroller.** A board runs DORAN's Rust implementation, talks to a computer over a serial link, and completes the three RFC-0001 exchanges with DORAN's Python reference implementation. DORAN's first Rust implementation runs on a computer with a standard library. A version for microcontrollers, without one, is still planned.
 2. **A small inference engine on an FPGA.** A fixed-function engine classifies sensor input. It is later placed behind a node or a gateway from the first track.
 
 ## Where to contribute
