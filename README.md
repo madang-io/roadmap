@@ -4,9 +4,9 @@
 
 <h1 align="center">Madang (마당)</h1>
 
-Madang is an open-source organization. Our first area of work is AI, where we are exploring how systems on different devices can work together. DORAN, our first project, proposes a protocol for exchanging tasks between cloud and edge AI nodes. We welcome ideas in other fields when they connect to an existing project or a problem our community wants to solve.
+Madang is an open-source organization. Our first area of work is AI, where we are exploring how systems on different devices can work together. DORAN, our first project, proposes a protocol for exchanging tasks between cloud and edge AI nodes. Saegim, our second project, builds edge AI hardware that sits next to sensors and takes part in DORAN. We welcome ideas in other fields when they connect to an existing project or a problem our community wants to solve.
 
-The [organization roadmap](ROADMAP.md) explains our priorities and how to propose a new direction. The [DORAN project profile](projects/doran.md) explains why we started there and where to review the protocol.
+The [organization roadmap](ROADMAP.md) explains our priorities and how to propose a new direction. The [DORAN project profile](projects/doran.md) explains why we started there and where to review the protocol. The [Saegim project profile](projects/saegim.md) explains how it builds on DORAN.
 
 ## Taking part
 

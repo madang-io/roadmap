@@ -21,6 +21,7 @@ Current role holders:
 | --- | --- | --- |
 | Organization, roadmap repository | Organization admin | `claude1019` |
 | DORAN | Project maintainer | `log0to1` |
+| Saegim | Project maintainer | `claude1019` |
 
 The organization admin appoints a maintainer when a project is accepted and records the appointment in this table through a PR. A maintainer can step down the same way.
 
@@ -76,7 +77,7 @@ Every project profile states one stage. The stage tells a new contributor how se
 | Active | The project has a stable core and makes versioned releases. Breaking changes follow the project's documented process. | — |
 | Archived | No longer maintained. The repositories become read-only and the profile says why. | The organization admin may reopen it through a roadmap PR. |
 
-A project can be archived from any stage. DORAN is currently Incubating.
+A project can be archived from any stage. DORAN and Saegim are currently Incubating.
 
 ## Language and AI-assisted contributions
 
